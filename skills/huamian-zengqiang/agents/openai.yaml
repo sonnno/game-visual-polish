@@ -1,0 +1,4 @@
+interface:
+  display_name: "画面增强"
+  short_description: "修复游戏中的 3D 模型、材质和光影问题，增强画面并验证实机效果"
+  default_prompt: "使用 $huamian-zengqiang 检查并直接增强当前游戏画面，修复可见的建模问题，保留原有美术风格和玩法，验证修改效果。"
